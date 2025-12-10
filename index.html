@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Contest Poll</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎥 Video Contest Poll</h1>
+            <p class="subtitle">Vote for your favorite video!</p>
+        </header>
+
+        <main>
+            <div class="poll-section">
+                <div class="video-card">
+                    <div class="video-thumbnail">
+                        <div class="video-placeholder">📹</div>
+                        <span class="video-number">Video 1</span>
+                    </div>
+                    <h3>Entry #1</h3>
+                    <p class="video-description">Amazing creativity and storytelling</p>
+                    <button class="vote-btn" data-video="1">Vote</button>
+                    <div class="vote-count">
+                        <span class="count">0</span> votes
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-progress="1"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="video-card">
+                    <div class="video-thumbnail">
+                        <div class="video-placeholder">📹</div>
+                        <span class="video-number">Video 2</span>
+                    </div>
+                    <h3>Entry #2</h3>
+                    <p class="video-description">Excellent production quality</p>
+                    <button class="vote-btn" data-video="2">Vote</button>
+                    <div class="vote-count">
+                        <span class="count">0</span> votes
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-progress="2"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="video-card">
+                    <div class="video-thumbnail">
+                        <div class="video-placeholder">📹</div>
+                        <span class="video-number">Video 3</span>
+                    </div>
+                    <h3>Entry #3</h3>
+                    <p class="video-description">Innovative concept and execution</p>
+                    <button class="vote-btn" data-video="3">Vote</button>
+                    <div class="vote-count">
+                        <span class="count">0</span> votes
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-progress="3"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="video-card">
+                    <div class="video-thumbnail">
+                        <div class="video-placeholder">📹</div>
+                        <span class="video-number">Video 4</span>
+                    </div>
+                    <h3>Entry #4</h3>
+                    <p class="video-description">Outstanding performance</p>
+                    <button class="vote-btn" data-video="4">Vote</button>
+                    <div class="vote-count">
+                        <span class="count">0</span> votes
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-progress="4"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-section">
+                <div class="alert" id="alert" style="display: none;"></div>
+                <div class="stats">
+                    <h2>Poll Statistics</h2>
+                    <p>Total Votes: <strong id="total-votes">0</strong></p>
+                    <p class="note">💡 You can vote once per session</p>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 Video Contest Poll | Made with ❤️</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
